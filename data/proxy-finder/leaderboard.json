@@ -1,68 +1,73 @@
 [
   {
     "source": "v2ray_official",
-    "configs": 379,
-    "trust": 34491
+    "configs": 326,
+    "trust": 29282
   },
   {
     "source": "outline_vpn",
-    "configs": 178,
-    "trust": 15853
+    "configs": 227,
+    "trust": 19828
   },
   {
     "source": "v2rayconfigs",
-    "configs": 119,
-    "trust": 11840
+    "configs": 120,
+    "trust": 11911
   },
   {
     "source": "iProxyChannel",
-    "configs": 88,
-    "trust": 7679
+    "configs": 111,
+    "trust": 9574
   },
   {
-    "source": "v2raycollector",
-    "configs": 71,
-    "trust": 6105
+    "source": "irproxy",
+    "configs": 50,
+    "trust": 4109
   },
   {
     "source": "v2ray_configs_pool",
-    "configs": 40,
-    "trust": 3793
-  },
-  {
-    "source": "proxiteiegram",
-    "configs": 39,
-    "trust": 3371
+    "configs": 43,
+    "trust": 4032
   },
   {
     "source": "FilterShekanChannel",
     "configs": 33,
-    "trust": 3280
+    "trust": 3300
   },
   {
-    "source": "proxystore11",
-    "configs": 10,
-    "trust": 950
+    "source": "v2raycollector",
+    "configs": 30,
+    "trust": 2470
   },
   {
     "source": "vpnbaz",
     "configs": 9,
-    "trust": 811
+    "trust": 818
+  },
+  {
+    "source": "proxystore11",
+    "configs": 8,
+    "trust": 750
   },
   {
     "source": "v2ray_team",
     "configs": 7,
-    "trust": 690
+    "trust": 700
+  },
+  {
+    "source": "v2rayvpnchannel",
+    "configs": 8,
+    "trust": 652
+  },
+  {
+    "source": "vless_ir",
+    "configs": 7,
+    "trust": 566
   },
   {
     "source": "V2RayRootFree",
     "configs": 5,
     "trust": 500
-  },
-  {
-    "source": "v2rayvpnchannel",
-    "configs": 6,
-    "trust": 494
   },
   {
     "source": "v2rayng_channel",
@@ -75,17 +80,12 @@
     "trust": 450
   },
   {
-    "source": "vless_ir",
-    "configs": 4,
-    "trust": 340
-  },
-  {
-    "source": "proxy_qavi",
-    "configs": 1,
-    "trust": 83
-  },
-  {
     "source": "proxydaemi",
+    "configs": 1,
+    "trust": 82
+  },
+  {
+    "source": "proxymtprotoir",
     "configs": 1,
     "trust": 81
   }
