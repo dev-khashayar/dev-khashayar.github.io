@@ -1,78 +1,73 @@
 [
   {
     "source": "v2ray_official",
-    "configs": 406,
-    "trust": 38463
+    "configs": 379,
+    "trust": 34491
   },
   {
     "source": "outline_vpn",
-    "configs": 177,
-    "trust": 16794
+    "configs": 178,
+    "trust": 15853
   },
   {
     "source": "v2rayconfigs",
-    "configs": 120,
-    "trust": 11930
+    "configs": 119,
+    "trust": 11840
   },
   {
     "source": "iProxyChannel",
-    "configs": 81,
-    "trust": 7484
+    "configs": 88,
+    "trust": 7679
   },
   {
     "source": "v2raycollector",
-    "configs": 58,
-    "trust": 5096
+    "configs": 71,
+    "trust": 6105
   },
   {
     "source": "v2ray_configs_pool",
-    "configs": 37,
-    "trust": 3567
+    "configs": 40,
+    "trust": 3793
+  },
+  {
+    "source": "proxiteiegram",
+    "configs": 39,
+    "trust": 3371
   },
   {
     "source": "FilterShekanChannel",
     "configs": 33,
-    "trust": 3300
-  },
-  {
-    "source": "proxiteiegram",
-    "configs": 34,
-    "trust": 2967
+    "trust": 3280
   },
   {
     "source": "proxystore11",
     "configs": 10,
-    "trust": 980
+    "trust": 950
   },
   {
     "source": "vpnbaz",
     "configs": 9,
-    "trust": 844
+    "trust": 811
   },
   {
     "source": "v2ray_team",
     "configs": 7,
-    "trust": 700
-  },
-  {
-    "source": "vless_ir",
-    "configs": 6,
-    "trust": 549
-  },
-  {
-    "source": "v2rayvpnchannel",
-    "configs": 6,
-    "trust": 538
+    "trust": 690
   },
   {
     "source": "V2RayRootFree",
     "configs": 5,
-    "trust": 490
+    "trust": 500
+  },
+  {
+    "source": "v2rayvpnchannel",
+    "configs": 6,
+    "trust": 494
   },
   {
     "source": "v2rayng_channel",
     "configs": 5,
-    "trust": 480
+    "trust": 470
   },
   {
     "source": "v2ray3",
@@ -80,8 +75,18 @@
     "trust": 450
   },
   {
+    "source": "vless_ir",
+    "configs": 4,
+    "trust": 340
+  },
+  {
     "source": "proxy_qavi",
     "configs": 1,
-    "trust": 82
+    "trust": 83
+  },
+  {
+    "source": "proxydaemi",
+    "configs": 1,
+    "trust": 81
   }
 ]
